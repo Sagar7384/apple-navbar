@@ -1,0 +1,79 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  font-family: 'Courier New', Courier, monospace;
+  background-color: #fff;
+  color: #000;
+}
+
+/* Navbar container */
+nav {
+  background-color: whitesmoke;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 50px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); /* subtle shadow */
+}
+
+/* Logo styling */
+.logo a {
+  font-family: cursive, sans-serif;
+  font-size: 1.6rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: brown;
+  transition: transform 0.3s ease;
+}
+
+.logo a:hover {
+  transform: scale(1.05);
+}
+
+/* Nav links container */
+.nav-link {
+  display: flex;
+  gap: 1.8rem;
+}
+
+/* Nav link styling */
+.nav-link li a {
+  position: relative;
+  color: #000;
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 5px 0;
+  transition: color 0.3s ease;
+}
+
+/* Underline animation */
+.nav-link li a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -2px;
+  transform: translateX(-50%);
+  width: 0%;
+  height: 2px;
+  background-color: green;
+  transition: width 0.3s ease;
+}
+
+/* Hover effects */
+.nav-link li a:hover {
+  color: green;
+}
+
+.nav-link li a:hover::after {
+  width: 100%;
+}
